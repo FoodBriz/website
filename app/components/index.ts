@@ -20,3 +20,8 @@ export { default as StoryCard } from './StoryCard';
 export { default as VideoGrid } from './VideoGrid';
 export { default as SubscribeCTA } from './SubscribeCTA';
 export { default as Logo } from './Logo';
+// Auth Components
+export { default as LoginForm } from './auth/LoginForm';
+export { default as SignupForm } from './auth/SignupForm';
+export { default as OTPVerification } from './auth/OTPVerification';
+export { default as GoogleAuthButton } from './auth/GoogleAuthButton';
