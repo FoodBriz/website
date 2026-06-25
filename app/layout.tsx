@@ -61,7 +61,7 @@ export const metadata: Metadata = {
       "Order premium pickles, ready-to-eat meals, and regional delicacies. Authentic flavors delivered fresh to your doorstep.",
     images: [
       {
-        url: "/og-image.jpg",
+        url: "/og-image.svg",
         width: 1200,
         height: 630,
         alt: "FoodBriz - Authentic Indian Food Delivery",
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
     title: "FoodBriz — Authentic Flavors, Freshly Prepared",
     description:
       "Order premium pickles, ready-to-eat meals, and regional delicacies.",
-    images: ["/og-image.jpg"],
+    images: ["/og-image.svg"],
   },
   verification: {
     google: "your-google-verification-code",
@@ -99,8 +99,9 @@ export default function RootLayout({
           src="https://sdk.cashfree.com/js/v3/cashfree.js"
           strategy="lazyOnload"
         />
-        <link rel="icon" href="/favicon.ico" sizes="any" />
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.svg" />
+        <link rel="manifest" href="/manifest.json" />
       </head>
       <body className="min-h-full flex flex-col bg-slate-50 text-slate-900">
         <CartProvider>

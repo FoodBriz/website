@@ -1,0 +1,13 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://foodbriz.com/sitemap.xml
+
+# Disallow admin routes (if any in future)
+Disallow: /admin/
+Disallow: /api/
+
+# Crawl-delay
+Crawl-delay: 1

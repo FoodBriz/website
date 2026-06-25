@@ -1,0 +1,27 @@
+{
+  "name": "FoodBriz - Authentic Flavors, Freshly Prepared",
+  "short_name": "FoodBriz",
+  "description": "Order premium pickles, ready-to-eat meals, and regional delicacies. Authentic flavors delivered fresh to your doorstep.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff7ed",
+  "theme_color": "#f97316",
+  "orientation": "portrait",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.svg",
+      "sizes": "180x180",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["food", "shopping", "lifestyle"],
+  "screenshots": []
+}
